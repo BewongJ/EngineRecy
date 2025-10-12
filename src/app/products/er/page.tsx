@@ -101,7 +101,7 @@ export default function ProductDetail() {
               Engine Recy
             </h1>
             <h1 className="text-2xl sm:text-3xl font-bold mb-2 text-white leading-tight">
-              Model: StreetRim Table
+              Model: StreetLim Table
             </h1>
 
             <p className="text-gray-400 mb-4">
@@ -185,6 +185,10 @@ export default function ProductDetail() {
           <p>
             <br />
             Total height: 36 cm
+          </p>
+          <p>
+            <br />
+            Weight: 24 kg
           </p>
         </div>
       </div>
